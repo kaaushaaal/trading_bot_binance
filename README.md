@@ -66,16 +66,8 @@ pip install -r requirements.txt
 
 Set environment variables:
 
-**Linux / Mac**
 ```bash
-export BINANCE_API_KEY=your_testnet_api_key
-export BINANCE_API_SECRET=your_testnet_api_secret
-```
-
-**Windows (PowerShell)**
-```powershell
-setx BINANCE_API_KEY "your_testnet_api_key"
-setx BINANCE_API_SECRET "your_testnet_api_secret"
+python cli.py config <API_KEY> <API_SECRET>
 ```
 
 ---
@@ -83,29 +75,25 @@ setx BINANCE_API_SECRET "your_testnet_api_secret"
 ## How to Run — CLI
 
 ### MARKET Order
-
-```bash
-python cli.py place-order \
-  --symbol BTCUSDT \
-  --side BUY \
-  --order-type MARKET \
-  --quantity 0.001
+```
+python cli.py order <SYMBOL> <SIDE> MARKET <QUANTITY>
 ```
 
-### LIMIT Order
-
-```bash
-python cli.py place-order \
-  --symbol BTCUSDT \
-  --side SELL \
-  --order-type LIMIT \
-  --quantity 0.001 \
-  --price 60000
+#### Example
 ```
-
+python cli.py order BTCUSDT BUY MARKET 0.003
+```
+LIMIT Order
+```
+python cli.py order <SYMBOL> <SIDE> LIMIT <QUANTITY> --price <PRICE>
+```
+#### Example
+```
+python cli.py order BTCUSDT SELL LIMIT 0.003 --price 60000
+```
 ---
 
-## How to Run — Streamlit UI (IMPORTANT)
+## How to Run — Streamlit UI
 
 ### Start the Streamlit app
 
