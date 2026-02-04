@@ -83,7 +83,7 @@ python cli.py order <SYMBOL> <SIDE> MARKET <QUANTITY>
 ```
 python cli.py order BTCUSDT BUY MARKET 0.003
 ```
-LIMIT Order
+### LIMIT Order
 ```
 python cli.py order <SYMBOL> <SIDE> LIMIT <QUANTITY> --price <PRICE>
 ```
