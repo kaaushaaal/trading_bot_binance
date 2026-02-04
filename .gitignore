@@ -1,0 +1,16 @@
+# Credentials and Environment
+.env
+venv/
+
+# Logs
+# We keep the logs folder but ignore specific logs if you want, 
+# though for the task, you SHOULD include the logs you generated.
+# logs/bot.log 
+
+# Python cache
+__pycache__/
+*.pyc
+
+# IDEs
+.vscode/
+.idea/
