@@ -44,6 +44,7 @@ trading_bot/
 ### 1. Clone the repository / extract zip
 
 ```bash
+git clone https://github.com/kaaushaaal/trading_bot_binance
 cd trading_bot
 ```
 
