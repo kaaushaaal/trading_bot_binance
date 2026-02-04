@@ -45,7 +45,7 @@ trading_bot/
 
 ```bash
 git clone https://github.com/kaaushaaal/trading_bot_binance
-cd trading_bot
+cd trading_bot_binance
 ```
 
 ### 2. Create and activate virtual environment (recommended)
